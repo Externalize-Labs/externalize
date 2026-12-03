@@ -23,6 +23,7 @@ file `<cat>-<hex>.xdr.gz` lives at `<cat>/<hex[0..2]>/<hex[2..4]>/<hex[4..6]>/`.
 | `results-64791359.xdr.gz` | ledger 64791359's result entry, bare XDR |
 | `meta-*.xdr.b64` | `TransactionMeta` of two Soroban transactions, from mainnet RPC `getTransaction` |
 | `bundle-64791359.json` | `externalize/bundle/v2` conformance bundle built from the above; regenerate with `UPDATE_FIXTURES=1 cargo test` |
+| `bundle-65802222.json` | Protocol 30 ledger 65802222 (closed 2026-12-03), whose `scpValue` is `STELLAR_VALUE_SIGNED_MS`. It has an invocation claim for transaction `605d2f42…5b9e` op 0. Built by exnode `main` (c37d8a7) from the mainnet archive and `mainnet.sorobanrpc.com`: `exnode bundle --invocation 605d2f42…5b9e:0`. Checked by `tests/protocol30.rs` |
 
 ## `testnet/`: checkpoint 5052927 (`004d19ff`)
 
