@@ -3,3 +3,5 @@ pkg/
 examples/web/pkg/
 site/pkg/
 site/samples/
+__pycache__/
+*.pyc
